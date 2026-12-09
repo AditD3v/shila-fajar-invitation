@@ -37,18 +37,8 @@ export type NavigationItem = {
     icon: NavigationIcon;
 };
 
-
-/* =====================================
-   GOOGLE MAPS
-===================================== */
-
 const mapsUrl =
     "https://www.google.com/maps/search/?api=1&query=4.1337795%2C117.6526868";
-
-
-/* =====================================
-   WEDDING CONFIGURATION
-===================================== */
 
 export const wedding = {
     couple: "Shila & Fajar",
@@ -61,78 +51,47 @@ export const wedding = {
 
     cover: "/assets/images/share-cover.jpeg",
 
-
-    /* =====================================
-       BRIDE & GROOM
-    ===================================== */
-
     bride: {
         nickname: "Shila",
-
         name: "Nur Fazira",
-
         parents: "Bapak M. Basri & Ibu Hj. Nurjannah",
-
         description: "Putri kedua",
     },
 
     groom: {
         nickname: "Fajar",
-
         name: "Fajar",
-
         parents: "Bapak Haya & Ibu Erna",
-
         description: "Putra pertama",
     },
 
-
-    /* =====================================
-       THEME
-    ===================================== */
-
     theme: {
         primary: "#922747",
-
         secondary: "#B54E70",
-
         background: "#F8E6A5",
-
         text: "#4A192C",
-
         accent: "#D98EA2",
-
         active: "#FFF5E9",
-
         border: "#BA826B",
 
         inputBackground: "#FFF9EF",
-
         inputText: "#4A192C",
 
         navigation: "#651C37",
-
         navigationText: "#FFF9EF",
 
         button: "#922747",
-
         buttonText: "#FFF9EF",
 
         maxWidth: "480px",
     },
-
-
-    /* =====================================
-       OPENING INVITATION
-    ===================================== */
 
     opening: {
         enabled: true,
 
         video: "/assets/videos/IMG_01.mp4",
 
-        guestPrefix:
-            "Kepada Yth. Bapak/Ibu/Saudara/i",
+        guestPrefix: "Kepada Yth. Bapak/Ibu/Saudara/i",
 
         defaultGuest: "Tamu Undangan",
 
@@ -145,11 +104,6 @@ export const wedding = {
         },
     },
 
-
-    /* =====================================
-       MUSIC PLAYER
-    ===================================== */
-
     music: {
         enabled: true,
 
@@ -159,23 +113,16 @@ export const wedding = {
 
         volume: 0.7,
 
-        // 01:29 = 89 detik
+        // 1 menit 29 detik = 89 detik.
         startAt: 89,
 
         loop: true,
     },
 
-
-    /* =====================================
-       WEDDING EVENTS
-    ===================================== */
-
     event: {
         akad: {
             date: "Senin, 21 Desember 2026",
-
             time: "10.00 WITA",
-
             venue: "Gedung Akbar Ali",
 
             address:
@@ -186,9 +133,7 @@ export const wedding = {
 
         reception: {
             date: "Senin, 21 Desember 2026",
-
             time: "11.00 WITA - Selesai",
-
             venue: "Gedung Akbar Ali",
 
             address:
@@ -199,60 +144,36 @@ export const wedding = {
 
         secondReception: {
             date: "Selasa, 22 Desember 2026",
-
             time: "10.00 WITA",
-
             venue: "Kediaman Mempelai Pria",
 
             address:
                 "Jl. Hasanuddin (Kampung Pukat Jembatan 3)",
 
+            // Isi apabila client memberikan link lokasi kedua.
             mapsUrl: "",
         },
     },
 
-
-    /* =====================================
-       INVITATION SECTIONS
-    ===================================== */
-
     sections: [
-
-        // SECTION 1 — HOME
-
         {
             id: "home",
-
             label: "Home",
-
             type: "video",
-
             video: "/assets/videos/IMG_02.mp4",
         },
 
-
-        // SECTION 2 — BRIDE & GROOM
-
         {
             id: "couple",
-
             label: "Bride & Groom",
-
             type: "video",
-
             video: "/assets/videos/IMG_03.mp4",
         },
 
-
-        // SECTION 3 — SAVE THE DATE
-
         {
             id: "event",
-
             label: "Save the Date",
-
             type: "video",
-
             video: "/assets/videos/IMG_04.mp4",
 
             overlay: "countdown",
@@ -264,16 +185,10 @@ export const wedding = {
             },
         },
 
-
-        // SECTION 4 — LOKASI AKAD & RESEPSI
-
         {
             id: "location",
-
             label: "Lokasi Akad & Resepsi",
-
             type: "video",
-
             video: "/assets/videos/IMG_05.mp4",
 
             overlay: "maps",
@@ -289,97 +204,40 @@ export const wedding = {
             },
         },
 
-
-        // SECTION 5 — RESEPSI KEDUA
-
         {
             id: "second-reception",
-
             label: "Resepsi Kedua",
-
             type: "video",
-
             video: "/assets/videos/IMG_06.mp4",
+
+            // Tambahkan overlay maps jika link sudah tersedia.
         },
-
-
-        // SECTION 6 — GALLERY
 
         {
             id: "gallery",
-
             label: "Our Moments",
-
             type: "gallery",
         },
 
-
-        // SECTION 7 — LOVE STORY PART 1 (BARU)
-
-        {
-            id: "love-story",
-
-            label: "Our Love",
-
-            type: "video",
-
-            video: "/assets/videos/IMG_07.mp4",
-        },
-
-
-        // SECTION 8 — LOVE STORY PART 2 (BARU)
-
-        {
-            id: "love-story-2",
-
-            label: "Our Love Part 2",
-
-            type: "video",
-
-            video: "/assets/videos/IMG_08.mp4",
-        },
-
-
-        // SECTION 9 — WEDDING GIFT
-
         {
             id: "gift",
-
             label: "Wedding Gift",
-
             type: "gift",
         },
 
-
-        // SECTION 10 — RSVP
-
         {
             id: "rsvp",
-
             label: "RSVP",
-
             type: "rsvp",
         },
 
-
-        // SECTION 11 — CLOSING
-
         {
             id: "closing",
-
             label: "Closing",
-
             type: "video",
-
-            video: "/assets/videos/IMG_09.mp4",
+            video: "/assets/videos/IMG_07.mp4",
         },
-
     ] as Section[],
-
-
-    /* =====================================
-       GALLERY CONFIGURATION
-    ===================================== */
 
     gallery: {
         enabled: true,
@@ -397,121 +255,65 @@ export const wedding = {
         ),
     },
 
-
-    /* =====================================
-       BOTTOM NAVIGATION
-    ===================================== */
-
     navigation: {
         enabled: true,
 
         items: [
             {
                 id: "home",
-
                 label: "Home",
-
                 icon: "home",
             },
-
             {
                 id: "couple",
-
                 label: "Couple",
-
                 icon: "couple",
             },
-
             {
                 id: "event",
-
                 label: "Event",
-
                 icon: "event",
             },
-
             {
                 id: "location",
-
                 label: "Map",
-
                 icon: "location",
             },
-
             {
                 id: "gallery",
-
                 label: "Gallery",
-
                 icon: "gallery",
             },
-
-            {
-                id: "love-story",
-
-                label: "Story",
-
-                icon: "couple",
-            },
-
             {
                 id: "gift",
-
                 label: "Gift",
-
                 icon: "gift",
             },
-
             {
                 id: "rsvp",
-
                 label: "RSVP",
-
                 icon: "rsvp",
             },
-
         ] as NavigationItem[],
 
         aliases: {
             "second-reception": "location",
-
-            "love-story-2": "love-story",
-
             closing: "rsvp",
-
         } as Record<string, string>,
     },
 
-
-    /* =====================================
-       BANK ACCOUNTS
-    ===================================== */
-
     accounts: [
-        // REKENING 1
         {
             bank: "Mandiri",
-
             number: "1490014807160",
-
             name: "FAJAR",
         },
-
-
-        // REKENING 2
         {
             bank: "Mandiri",
-
             number: "1490015255757",
-
             name: "NUR FAZIRA",
         },
     ] as BankAccount[],
-
-
-    /* =====================================
-       WEDDING GIFT CONFIGURATION
-    ===================================== */
 
     gift: {
         title: "Wedding Gift",
@@ -528,18 +330,12 @@ export const wedding = {
         defaultExpanded: false,
     },
 
-
-    /* =====================================
-       RSVP CONFIGURATION
-    ===================================== */
-
     rsvp: {
         enabled: true,
 
         apiUrl: "https://script.google.com/macros/s/AKfycbznQmtsvp77qaYbbUlEBZk8YAxNlmUTWQhTIytlNlwykN5npNaDr9yVkTqCCcN0qc60/exec",
 
-        title:
-            "Konfirmasi Kehadiran dan Ucapan Doa",
+        title: "Konfirmasi Kehadiran dan Ucapan Doa",
 
         wishesTitle: "Ucapan Tamu",
 
